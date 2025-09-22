@@ -27,7 +27,7 @@ function App() {
 
     {products?.map(( item  , index)=> 
     <Fragment key={index}>
-    <li>{item?.description}</li>
+    <li>{item?.title}</li>
      </Fragment>
     
     )}
